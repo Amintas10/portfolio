@@ -27,7 +27,8 @@ $projetos = [
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body><main>
-<nav><a href="#sobre">Sobre</a><a href="#experiencia">Experiência</a><a href="#formacao">Formação</a><a href="#habilidades">Habilidades</a><a href="#projetos">Projetos</a><a href="#contato">Contato</a></nav>
+<nav><button class="menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false">☰ Menu</button><div class="menu-links"><a href="#sobre">Sobre</a><a href="#experiencia">Experiência</a><a href="#formacao">Formação</a><a href="#habilidades">Habilidades</a><a href="#projetos">Projetos</a><a href="#contato">Contato</a></div></nav>
+<script>var menuBtn=document.querySelector('.menu-btn');var menuLinks=document.querySelector('.menu-links');menuBtn.addEventListener('click',function(){var aberto=menuLinks.classList.toggle('aberto');menuBtn.setAttribute('aria-expanded',aberto);menuBtn.textContent=aberto?'✕ Fechar':'☰ Menu';});menuLinks.addEventListener('click',function(){menuLinks.classList.remove('aberto');menuBtn.setAttribute('aria-expanded','false');menuBtn.textContent='☰ Menu';});</script>
 <div style="text-align:center"><img src="fotos/foto.jpg" alt="Foto de José Amintas" style="width:min(160px,40vw);aspect-ratio:1;object-fit:cover;border-radius:50%;border:3px solid #22c55e"></div>
 <h1><?= htmlspecialchars($nome) ?></h1>
 <p style="text-align:center"><strong><?= htmlspecialchars($area) ?></strong> · <?= htmlspecialchars($cidade) ?></p>
