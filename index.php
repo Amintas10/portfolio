@@ -48,7 +48,7 @@ $projetos = [
 <?php foreach($habilidadesPessoais as $h): ?><li><?= htmlspecialchars($h) ?></li><?php endforeach; ?>
 </ul></section>
 <section class="card" id="projetos"><h2>Projetos no GitHub</h2><div class="projetos">
-<?php foreach($projetos as $p): ?><div class="projeto"><a href="<?= htmlspecialchars($p['url']) ?>" target="_blank"><?= htmlspecialchars($p['nome']) ?></a><p><?= htmlspecialchars($p['descricao']) ?></p><span><?= htmlspecialchars($p['linguagem']) ?></span></div><?php endforeach; ?>
+<div class="projeto"><a href="https://amintas10.github.io/promocoes-jogos/" target="_blank">Promoções de Jogos</a><p>Site que reúne promoções e jogos grátis da Steam, Epic Games e GOG, atualizado automaticamente.</p><span>PHP, HTML e CSS</span></div><?php foreach($projetos as $p): ?><div class="projeto"><a href="<?= htmlspecialchars($p['url']) ?>" target="_blank"><?= htmlspecialchars($p['nome']) ?></a><p><?= htmlspecialchars($p['descricao']) ?></p><span><?= htmlspecialchars($p['linguagem']) ?></span></div><?php endforeach; ?>
 </div><p>GitHub: <a href="<?= htmlspecialchars($github) ?>" target="_blank" style="color:#22c55e">Amintas10</a></p></section>
 <section class="card" id="musica"><h2>O que estou escutando</h2><p>Um pouco do meu gosto musical: música pop, rap geek e músicas de anime. Aperta o play e ouve junto comigo.</p><iframe style="border-radius:12px;width:100%;max-width:100%" src="https://open.spotify.com/embed/playlist/0ucVoDQ8ZX4rwq3zpqZQmY?utm_source=generator&theme=0" height="352" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Player do Spotify - Músicas pop"></iframe></section>
 <section class="card" id="contato"><h2>Contato</h2><ul>
