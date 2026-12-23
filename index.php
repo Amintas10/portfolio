@@ -24,7 +24,7 @@ $projetos = [
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title><?= htmlspecialchars($nome) ?> — Portfólio</title>
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=3">
 </head>
 <body><main>
 <nav><button class="menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false">☰ Menu</button><div class="menu-links"><a href="#sobre">Sobre</a><a href="#experiencia">Experiência</a><a href="#formacao">Formação</a><a href="#habilidades">Habilidades</a><a href="#projetos">Projetos</a><a href="#contato">Contato</a></div></nav>

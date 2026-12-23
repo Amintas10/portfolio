@@ -59,3 +59,8 @@ a{overflow-wrap:anywhere}
   .menu-links a{text-align:left;font-size:16px;padding:12px;border-radius:12px}
   section{scroll-margin-top:80px}
 }
+
+@media (max-width:600px){
+  .menu-links{display:none!important}
+  .menu-links.aberto{display:flex!important}
+}
