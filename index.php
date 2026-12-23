@@ -28,7 +28,7 @@ $projetos = [
 <link rel="stylesheet" href="css/style.css?v=3">
 </head>
 <body><main>
-<nav><button class="menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false">☰ Menu</button><div class="menu-links"><a href="#sobre">Sobre</a><a href="#experiencia">Experiência</a><a href="#formacao">Formação</a><a href="#habilidades">Habilidades</a><a href="#projetos">Projetos</a><a href="#contato">Contato</a></div></nav>
+<nav><button class="menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false">☰ Menu</button><div class="menu-links"><a href="#sobre">Sobre</a><a href="#experiencia">Experiência</a><a href="#formacao">Formação</a><a href="#habilidades">Habilidades</a><a href="#projetos">Projetos</a><a href="#musica">Música</a><a href="#contato">Contato</a></div></nav>
 <script>var menuBtn=document.querySelector('.menu-btn');var menuLinks=document.querySelector('.menu-links');menuBtn.addEventListener('click',function(){var aberto=menuLinks.classList.toggle('aberto');menuBtn.setAttribute('aria-expanded',aberto);menuBtn.textContent=aberto?'✕ Fechar':'☰ Menu';});menuLinks.addEventListener('click',function(){menuLinks.classList.remove('aberto');menuBtn.setAttribute('aria-expanded','false');menuBtn.textContent='☰ Menu';});</script>
 <div style="text-align:center"><img src="fotos/foto.jpg" alt="Foto de José Amintas" style="width:min(160px,40vw);aspect-ratio:1;object-fit:cover;border-radius:50%;border:3px solid #22c55e"></div>
 <h1><?= htmlspecialchars($nome) ?></h1>
@@ -50,6 +50,7 @@ $projetos = [
 <section class="card" id="projetos"><h2>Projetos no GitHub</h2><div class="projetos">
 <?php foreach($projetos as $p): ?><div class="projeto"><a href="<?= htmlspecialchars($p['url']) ?>" target="_blank"><?= htmlspecialchars($p['nome']) ?></a><p><?= htmlspecialchars($p['descricao']) ?></p><span><?= htmlspecialchars($p['linguagem']) ?></span></div><?php endforeach; ?>
 </div><p>GitHub: <a href="<?= htmlspecialchars($github) ?>" target="_blank" style="color:#22c55e">Amintas10</a></p></section>
+<section class="card" id="musica"><h2>O que estou escutando</h2><p>Um pouco do meu gosto musical: rap geek e músicas de anime. Aperta o play e ouve junto comigo.</p><iframe style="border-radius:12px;width:100%;max-width:100%" src="https://open.spotify.com/embed/playlist/37i9dQZF1DZ06evO3E0AX6?utm_source=generator&theme=0" height="352" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Player do Spotify - This Is Player Tauz"></iframe></section>
 <section class="card" id="contato"><h2>Contato</h2><ul>
 <li>E-mail: <a href="mailto:jose14amintas@gmail.com" style="color:#22c55e">jose14amintas@gmail.com</a></li>
 <li>Celular/WhatsApp: <a href="https://wa.me/5579981125431" target="_blank" style="color:#22c55e">(79) 98112-5431</a></li>
