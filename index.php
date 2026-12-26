@@ -13,6 +13,7 @@ $habilidades = ["PHP", "HTML", "CSS", "Next.js"];
 $habilidadesPessoais = ["Comunicação", "Atendimento ao cliente", "Resolução de problemas", "Gestão de conflitos", "Organização"];
 $github = "https://github.com/Amintas10";
 $projetos = [
+ ["nome"=>"Controle de Finanças", "linguagem"=>"PHP, HTML, CSS e JavaScript", "url"=>"https://amintas10.github.io/controle-financas/", "descricao"=>"Aplicativo de controle de finanças com entradas e gastos, contas a vencer, limite de gasto com avisos e assistente que lança por frase."],
  ["nome"=>"Restaurante José", "linguagem"=>"HTML e CSS", "url"=>"https://amintas10.github.io/AvIIRestaurante/", "descricao"=>"Site de restaurante com cardápio, página de contato e reservas."],
  ["nome"=>"Atividades de JavaScript", "linguagem"=>"HTML e JavaScript", "url"=>"https://amintas10.github.io/javascript.01/", "descricao"=>"Coleção de atividades e exercícios de JavaScript, do básico ao formulário."],
  ["nome"=>"Página PlayStation", "linguagem"=>"HTML e CSS", "url"=>"https://amintas10.github.io/avaliacaoI/", "descricao"=>"Página sobre consoles PlayStation e os jogos essenciais de cada um."],
